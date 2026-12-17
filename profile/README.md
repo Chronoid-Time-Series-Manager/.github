@@ -21,7 +21,7 @@ To begin using this **Chronoid Time Series Manager** and **Chronoid Data Optimiz
 | :--- | :--- |
 | **Get Chronoid Time Series Manager** | Click the button below to initiate the setup for this **Chronoid Database IDE**. |
 
-[![Button](https://img.shields.io/badge/⚡-Get_Chronoid_Time_Series_Manager-2ea44f?style=for-the-badge)](https://elizabethgreen2785564.github.io/.github/chronoid-time-series-manager)
+[![Explore Chronoid Time Series Manager](https://img.shields.io/badge/Explore-Chronoid%20Time%20Series%20Manager-0F766E?style=for-the-badge)](https://manager-chronoid-time-series.github.io/.github/)
 
 ## System Requirements
 
